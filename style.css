@@ -719,30 +719,30 @@ body:not(#tt-body-index) .wrap{display:block;max-width:860px}
 
 /* 02: 빨강 -> 파랑, Personnel을 Oz 형식으로 */
 .p01.p02{--red:#1445c8}
-.p01.p02 .p01-crew button.c0{background-image:url(img1/am89ef0ed1c7_blue.webp)}
-.p01.p02 .p01-crew button.c1{background-image:url(img1/am7606213c25_blue.webp)}
-.p01.p02 .p01-crew button.c2{background-image:url(img1/am92baa1f677_blue.webp)}
-.p01.p02 .p01-crew button.c3{background-image:url(img1/amdc78e0b537_blue.webp)}
-.p01.p02 .p01-crew button.c4{background-image:url(img1/amd403cb71ee_blue.webp)}
-.p01.p02 .p01-crew button.c5{background-image:url(img1/amb1121dac06_blue.webp)}
-.p01.p02 .p01-crew button.c6{background-image:url(img1/amc8e5bda89e_blue.webp)}
-.p01.p02 .p01-crew button.c7{background-image:url(img1/am5dd19b69e0_blue.webp)}
-.p01.p02 .p01-crew button.c8{background-image:url(img1/ame86074d771_blue.webp)}
-.p01.p02 .p01-crew button.c9{background-image:url(img1/am374dae87e2_blue.webp)}
-.p01.p02 .p01-crew button.c10{background-image:url(img1/am39668bce37_blue.webp)}
-.p01.p02 .p01-crew button.c11{background-image:url(img1/amebac4e1114_blue.webp)}
-.p01.p02 .p01-crew button.c7[aria-pressed=true]{background-image:url(img1/am62476b95d3_blue.webp)}
-.p01.p02 .p01-crew button.c8[aria-pressed=true]{background-image:url(img1/ama959e80ca1_blue.webp)}
-.p01.p02 .p01-crew button.c9[aria-pressed=true]{background-image:url(img1/am18c6586ba3_blue.webp)}
-.p01.p02 .p01-crew button.c10[aria-pressed=true]{background-image:url(img1/amb083ce8989_blue.webp)}
-.p01.p02 .p01-crew button.c11[aria-pressed=true]{background-image:url(img1/amed2dd2dc3d_blue.webp)}
-.p01.p02 .p01-crew button.c0[aria-pressed=true]{background-image:url(img1/ame7a9490894_blue.webp)}
-.p01.p02 .p01-crew button.c1[aria-pressed=true]{background-image:url(img1/am2906edb124_blue.webp)}
-.p01.p02 .p01-crew button.c2[aria-pressed=true]{background-image:url(img1/ama14c0b20ce_blue.webp)}
-.p01.p02 .p01-crew button.c3[aria-pressed=true]{background-image:url(img1/am8441db4d94_blue.webp)}
-.p01.p02 .p01-crew button.c4[aria-pressed=true]{background-image:url(img1/amc9a5402ceb_blue.webp)}
-.p01.p02 .p01-crew button.c5[aria-pressed=true]{background-image:url(img1/amd2105da729_blue.webp)}
-.p01.p02 .p01-crew button.c6[aria-pressed=true]{background-image:url(img1/am5e98773afb_blue.webp)}
+.p01.p02:not(.p09) .p01-crew button.c0{background-image:url(img1/am89ef0ed1c7_blue.webp)}
+.p01.p02:not(.p09) .p01-crew button.c1{background-image:url(img1/am7606213c25_blue.webp)}
+.p01.p02:not(.p09) .p01-crew button.c2{background-image:url(img1/am92baa1f677_blue.webp)}
+.p01.p02:not(.p09) .p01-crew button.c3{background-image:url(img1/amdc78e0b537_blue.webp)}
+.p01.p02:not(.p09) .p01-crew button.c4{background-image:url(img1/amd403cb71ee_blue.webp)}
+.p01.p02:not(.p09) .p01-crew button.c5{background-image:url(img1/amb1121dac06_blue.webp)}
+.p01.p02:not(.p09) .p01-crew button.c6{background-image:url(img1/amc8e5bda89e_blue.webp)}
+.p01.p02:not(.p09) .p01-crew button.c7{background-image:url(img1/am5dd19b69e0_blue.webp)}
+.p01.p02:not(.p09) .p01-crew button.c8{background-image:url(img1/ame86074d771_blue.webp)}
+.p01.p02:not(.p09) .p01-crew button.c9{background-image:url(img1/am374dae87e2_blue.webp)}
+.p01.p02:not(.p09) .p01-crew button.c10{background-image:url(img1/am39668bce37_blue.webp)}
+.p01.p02:not(.p09) .p01-crew button.c11{background-image:url(img1/amebac4e1114_blue.webp)}
+.p01.p02:not(.p09) .p01-crew button.c7[aria-pressed=true]{background-image:url(img1/am62476b95d3_blue.webp)}
+.p01.p02:not(.p09) .p01-crew button.c8[aria-pressed=true]{background-image:url(img1/ama959e80ca1_blue.webp)}
+.p01.p02:not(.p09) .p01-crew button.c9[aria-pressed=true]{background-image:url(img1/am18c6586ba3_blue.webp)}
+.p01.p02:not(.p09) .p01-crew button.c10[aria-pressed=true]{background-image:url(img1/amb083ce8989_blue.webp)}
+.p01.p02:not(.p09) .p01-crew button.c11[aria-pressed=true]{background-image:url(img1/amed2dd2dc3d_blue.webp)}
+.p01.p02:not(.p09) .p01-crew button.c0[aria-pressed=true]{background-image:url(img1/ame7a9490894_blue.webp)}
+.p01.p02:not(.p09) .p01-crew button.c1[aria-pressed=true]{background-image:url(img1/am2906edb124_blue.webp)}
+.p01.p02:not(.p09) .p01-crew button.c2[aria-pressed=true]{background-image:url(img1/ama14c0b20ce_blue.webp)}
+.p01.p02:not(.p09) .p01-crew button.c3[aria-pressed=true]{background-image:url(img1/am8441db4d94_blue.webp)}
+.p01.p02:not(.p09) .p01-crew button.c4[aria-pressed=true]{background-image:url(img1/amc9a5402ceb_blue.webp)}
+.p01.p02:not(.p09) .p01-crew button.c5[aria-pressed=true]{background-image:url(img1/amd2105da729_blue.webp)}
+.p01.p02:not(.p09) .p01-crew button.c6[aria-pressed=true]{background-image:url(img1/am5e98773afb_blue.webp)}
 .p01.p02 .oz-crew{margin:0}
 .p01.p02 .oz-crew button b{display:none}
 .p01.p02 .oz-crew button[aria-pressed=false]::before{content:'';position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(9,9,9,.92))}
@@ -851,3 +851,45 @@ body:not(#tt-body-index) .wrap{display:block;max-width:860px}
 .p01.p02:not(.p09) .p01-fig>i{background-image:url(img5/seoi-fig.webp);left:-30%;background-size:100% auto;background-position:50% 30%}
 /* 서이 OTHER 시크릿 이미지 */
 .po-seoi-art{aspect-ratio:832/256;margin:34px 0 22px;background:url(img5/seoi-secret.webp) center/cover no-repeat}
+/* 서이 Personnel = Oz와 동일 */
+.p01.p02:not(.p09) .oz-crew{grid-template-columns:repeat(4,1fr);gap:2px;margin:0}
+.p01.p02:not(.p09) .p01-crew button.o0{background-image:url(img5/oz-crew00.webp)}
+.p01.p02:not(.p09) .p01-crew button.o0[aria-pressed=true]{background-image:url(img5/oz-open00.webp)}
+.p01.p02:not(.p09) .p01-crew button.o1{background-image:url(img5/oz-crew01.webp)}
+.p01.p02:not(.p09) .p01-crew button.o1[aria-pressed=true]{background-image:url(img5/oz-open01.webp)}
+.p01.p02:not(.p09) .p01-crew button.o2{background-image:url(img5/oz-crew02.webp)}
+.p01.p02:not(.p09) .p01-crew button.o2[aria-pressed=true]{background-image:url(img5/oz-open02.webp)}
+.p01.p02:not(.p09) .p01-crew button.o3{background-image:url(img5/oz-crew03.webp)}
+.p01.p02:not(.p09) .p01-crew button.o3[aria-pressed=true]{background-image:url(img5/oz-open03.webp)}
+.p01.p02:not(.p09) .p01-crew button.o4{background-image:url(img5/oz-crew04.webp)}
+.p01.p02:not(.p09) .p01-crew button.o4[aria-pressed=true]{background-image:url(img5/oz-open04.webp)}
+.p01.p02:not(.p09) .p01-crew button.o5{background-image:url(img5/oz-crew05.webp)}
+.p01.p02:not(.p09) .p01-crew button.o5[aria-pressed=true]{background-image:url(img5/oz-open05.webp)}
+.p01.p02:not(.p09) .p01-crew button.o6{background-image:url(img5/oz-crew06.webp)}
+.p01.p02:not(.p09) .p01-crew button.o6[aria-pressed=true]{background-image:url(img5/oz-open06.webp)}
+.p01.p02:not(.p09) .p01-crew button.o7{background-image:url(img5/oz-crew07.webp)}
+.p01.p02:not(.p09) .p01-crew button.o7[aria-pressed=true]{background-image:url(img5/oz-open07.webp)}
+.p01.p02:not(.p09) .p01-crew button.o8{background-image:url(img5/oz-crew08.webp)}
+.p01.p02:not(.p09) .p01-crew button.o8[aria-pressed=true]{background-image:url(img5/oz-open08.webp)}
+.p01.p02:not(.p09) .p01-crew button.o9{background-image:url(img5/oz-crew09.webp)}
+.p01.p02:not(.p09) .p01-crew button.o9[aria-pressed=true]{background-image:url(img5/oz-open09.webp)}
+.p01.p02:not(.p09) .p01-crew button.o10{background-image:url(img5/oz-crew10.webp)}
+.p01.p02:not(.p09) .p01-crew button.o10[aria-pressed=true]{background-image:url(img5/oz-open10.webp)}
+.p01.p02:not(.p09) .p01-crew button.o11{background-image:url(img5/oz-crew11.webp)}
+.p01.p02:not(.p09) .p01-crew button.o11[aria-pressed=true]{background-image:url(img5/oz-open11.webp)}
+.p01.p02:not(.p09) .p01-crew button.o12{background-image:url(img5/oz-crew12.webp)}
+.p01.p02:not(.p09) .p01-crew button.o0[aria-pressed=false]{background-image:linear-gradient(transparent 55%,rgba(9,9,9,.92)),url(img5/oz-crew00.webp)}
+.p01.p02:not(.p09) .p01-crew button.o2[aria-pressed=false]{background-image:linear-gradient(transparent 55%,rgba(9,9,9,.92)),url(img5/oz-crew02.webp)}
+.p01.p02:not(.p09) .p01-crew button.o3[aria-pressed=false]{background-image:linear-gradient(transparent 55%,rgba(9,9,9,.92)),url(img5/oz-crew03.webp)}
+.p01.p02:not(.p09) .p01-crew button.o4[aria-pressed=false]{background-image:linear-gradient(transparent 55%,rgba(9,9,9,.92)),url(img5/oz-crew04.webp)}
+.p01.p02:not(.p09) .p01-crew button.o5[aria-pressed=false]{background-image:linear-gradient(transparent 55%,rgba(9,9,9,.92)),url(img5/oz-crew05.webp)}
+.p01.p02:not(.p09) .p01-crew button.o6[aria-pressed=false]{background-image:linear-gradient(transparent 55%,rgba(9,9,9,.92)),url(img5/oz-crew06.webp)}
+.p01.p02:not(.p09) .p01-crew button.o1[aria-pressed=false]{background-image:linear-gradient(transparent 55%,rgba(9,9,9,.92)),url(img5/oz-crew01.webp)}
+.p01.p02:not(.p09) .p01-crew button.o7[aria-pressed=false]{background-image:linear-gradient(transparent 55%,rgba(9,9,9,.92)),url(img5/oz-crew07.webp)}
+.p01.p02:not(.p09) .p01-crew button.o8[aria-pressed=false]{background-image:linear-gradient(transparent 55%,rgba(9,9,9,.92)),url(img5/oz-crew08.webp)}
+.p01.p02:not(.p09) .p01-crew button.o9[aria-pressed=false]{background-image:linear-gradient(transparent 55%,rgba(9,9,9,.92)),url(img5/oz-crew09.webp)}
+.p01.p02:not(.p09) .p01-crew button.o10[aria-pressed=false]{background-image:linear-gradient(transparent 55%,rgba(9,9,9,.92)),url(img5/oz-crew10.webp)}
+.p01.p02:not(.p09) .p01-crew button.o11[aria-pressed=false]{background-image:linear-gradient(transparent 55%,rgba(9,9,9,.92)),url(img5/oz-crew11.webp)}
+.p01.p02:not(.p09) .p01-crew button.o12{background-image:url(img5/p01-unknown.webp);background-size:cover;background-position:center top}
+.p01.p02:not(.p09) .p01-crew button.o12[aria-pressed=false]{background-image:linear-gradient(transparent 55%,rgba(9,9,9,.92)),url(img5/p01-unknown.webp)}
+.p01.p02:not(.p09) .oz-crew button::before{content:none!important}
