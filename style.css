@@ -893,3 +893,8 @@ body:not(#tt-body-index) .wrap{display:block;max-width:860px}
 .p01.p02:not(.p09) .p01-crew button.o12{background-image:url(img5/p01-unknown.webp);background-size:cover;background-position:center top}
 .p01.p02:not(.p09) .p01-crew button.o12[aria-pressed=false]{background-image:linear-gradient(transparent 55%,rgba(9,9,9,.92)),url(img5/p01-unknown.webp)}
 .p01.p02:not(.p09) .oz-crew button::before{content:none!important}
+/* 서이 칸: 누르면 공개 */
+.p01.oz .p01-crew button.o12[aria-pressed=true],.p01.p02:not(.p09) .p01-crew button.o12[aria-pressed=true]{background:url(img5/oz-open12.webp) center top/cover no-repeat}
+/* 9 Personnel: 누르면 효과 없이 바로 공개 */
+.p01.p09 .p01-crew button[aria-pressed=true] span{background:none}
+.p01.p09 .p01-crew button[aria-pressed=true]::before{content:none}

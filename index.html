@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AFTERMESS</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 <link rel="stylesheet" href="post.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 </head>
@@ -1031,3 +1031,7 @@ document.addEventListener('click',function(e){var m=e.target.closest&&e.target.c
 </script>
 </body>
 </html>
+<script>
+/* 9 Personnel: 공개 그림을 미리 받아 두기 */
+(function(){var seen={};document.addEventListener('toggle',function(e){var d=e.target;if(!d.open||!d.closest('.p09'))return;d.querySelectorAll('.p01-crew button').forEach(function(b){var o=b.getAttribute('aria-pressed');b.setAttribute('aria-pressed','true');var m=getComputedStyle(b).backgroundImage.match(/url\("([^"]+)"\)/);b.setAttribute('aria-pressed',o);if(m&&!seen[m[1]]){seen[m[1]]=new Image();seen[m[1]].src=m[1];}});},true);})();
+</script>
